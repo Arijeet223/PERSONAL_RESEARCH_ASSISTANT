@@ -1,0 +1,149 @@
+Title: Agentic AI and Multiagentic: Are We Reinventing the Wheel?
+Authors: V. Botti
+Summary: The terms Agentic AI and Multiagentic AI have recently gained popularity in
+discussions on generative artificial intelligence, often used to describe
+autonomous software agents and systems composed of such agents. However, the
+use of these terms confuses these buzzwords with well-established concepts in
+AI literature: intelligent agents and multi-agent systems. This article offers
+a critical analysis of this conceptual misuse. We review the theoretical
+origins of "agentic" in the social sciences (Bandura, 1986) and philosophical
+notions of intentionality (Dennett, 1971), and then summarise foundational
+works on intelligent agents and multi-agent systems by Wooldridge, Jennings and
+others. We examine classic agent architectures, from simple reactive agents to
+Belief-Desire-Intention (BDI) models, and highlight key properties (autonomy,
+reactivity, proactivity, social capability) that define agency in AI. We then
+discuss recent developments in large language models (LLMs) and agent platforms
+based on LLMs, including the emergence of LLM-powered AI agents and open-source
+multi-agent orchestration frameworks. We argue that the term AI Agentic is
+often used as a buzzword for what are essentially AI agents, and AI
+Multiagentic for what are multi-agent systems. This confusion overlooks decades
+of research in the field of autonomous agents and multi-agent systems. The
+article advocates for scientific and technological rigour and the use of
+established terminology from the state of the art in AI, incorporating the
+wealth of existing knowledge, including standards for multi-agent system
+platforms, communication languages and coordination and cooperation algorithms,
+agreement technologies (automated negotiation, argumentation, virtual
+organisations, trust, reputation, etc.), into the new and promising wave of
+LLM-based AI agents, so as not to end up reinventing the wheel.
+AI Insights: This research article critically analyzes the terms "Agentic AI" and "Multiagentic AI," which have emerged in discussions surrounding generative artificial intelligence. The authors argue that these terms confuse established concepts in AI literature, specifically intelligent agents and multi-agent systems. They trace the theoretical origins of "agentic" back to social sciences and philosophy, while also summarizing foundational works by key figures like Wooldridge and Jennings on intelligent agents and multi-agent systems. The paper reviews classic agent architectures and the defining properties of agency in AI, including autonomy and social capability.
+
+Key contributions of the article include:
+
+1. **Conceptual Clarity**: It distinguishes between the contemporary buzzwords and well-defined terms in AI, emphasizing the misuse of "Agentic" and "Multiagentic."
+2. **Theoretical Framework**: It explores the philosophical and theoretical roots of agency, connecting them to AI literature.
+3. **Historical Insight**: It provides a summary of key developments in intelligent agents and multi-agent systems, highlighting foundational models and theories.
+4. **Practical Implications**: It discusses current advancements in large language models and their implications for AI agents, suggesting a need to integrate established knowledge and standards in the development of LLM-based AI systems.
+5. **Call for Rigor**: The article advocates for the use of precise terminology and established research to avoid redundancy in future AI developments.
+
+Overall, the article urges the AI community to build on existing knowledge rather than reinvent concepts that have been well-established.
+
+Title: Generative AI as Economic Agents
+Authors: Nicole Immorlica, Brendan Lucier, Aleksandrs Slivkins
+Summary: Traditionally, AI has been modeled within economics as a technology that
+impacts payoffs by reducing costs or refining information for human agents. Our
+position is that, in light of recent advances in generative AI, it is
+increasingly useful to model AI itself as an economic agent. In our framework,
+each user is augmented with an AI agent and can consult the AI prior to taking
+actions in a game. The AI agent and the user have potentially different
+information and preferences over the communication, which can result in
+equilibria that are qualitatively different than in settings without AI.
+AI Insights: This research abstract proposes a new framework in economic modeling by treating AI as an economic agent rather than merely a tool that aids human decision-making by reducing costs or improving information. The authors suggest that with advancements in generative AI, users can now interact with AI agents before making decisions in strategic settings. This interaction introduces varying information and preferences between users and their AI agents, potentially leading to new and distinct equilibria compared to traditional models that do not incorporate AI.
+
+**Key Contributions:**
+1. Introduces a novel approach to modeling AI as an economic agent in decision-making scenarios.
+2. Explores the interaction between AI agents and users, highlighting differences in information and preferences.
+3. Suggests that these interactions can lead to new equilibria that differ from existing economic models without AI involvement.
+
+Title: TRiSM for Agentic AI: A Review of Trust, Risk, and Security Management in LLM-based Agentic Multi-Agent Systems
+Authors: Shaina Raza, Ranjan Sapkota, Manoj Karkee, Christos Emmanouilidis
+Summary: Agentic AI systems, built upon large language models (LLMs) and deployed in
+multi-agent configurations, are redefining intelligence, autonomy,
+collaboration, and decision-making across enterprise and societal domains. This
+review presents a structured analysis of \textbf{Trust, Risk, and Security
+Management (TRiSM)} in the context of LLM-based Agentic Multi-Agent Systems
+(AMAS). We begin by examining the conceptual foundations of Agentic AI and
+highlight its architectural distinctions from traditional AI agents. We then
+adapt and extend the AI TRiSM framework for Agentic AI, structured around four
+key pillars: Explainability, ModelOps, Security, Privacy and Governance, each
+contextualized to the challenges of multi-agent LLM systems. A novel risk
+taxonomy is proposed to capture the unique threats and vulnerabilities of
+Agentic AI, ranging from coordination failures to prompt-based adversarial
+manipulation. To support practical assessment in Agentic AI works, we introduce
+two novel metrics: the Component Synergy Score (CSS), which quantifies the
+quality of inter-agent collaboration, and the Tool Utilization Efficacy (TUE),
+which evaluates the efficiency of tool use within agent workflows. We further
+discuss strategies for improving explainability in Agentic AI , as well as
+approaches to enhancing security and privacy through encryption, adversarial
+robustness, and regulatory compliance. The review concludes with a research
+roadmap for the responsible development and deployment of Agentic AI, outlining
+critical directions to align emerging systems with TRiSM principles for safe,
+transparent, and accountable operation.
+AI Insights: This research abstract examines the evolving landscape of Agentic AI systems, particularly those utilizing large language models (LLMs) in multi-agent configurations. The key contributions include:
+
+1. **Conceptual Foundations**: The study distinguishes Agentic AI from traditional AI agents, providing a theoretical basis for understanding its unique characteristics.
+
+2. **Adaptation of TRiSM Framework**: The authors adapt and extend the Trust, Risk, and Security Management (TRiSM) framework specifically for Agentic AI, organizing it around four pillars: Explainability, ModelOps, Security, Privacy, and Governance.
+
+3. **Risk Taxonomy**: A novel taxonomy of risks is introduced, identifying specific threats and vulnerabilities faced by Agentic AI systems, such as coordination failures and adversarial manipulations via prompts.
+
+4. **Novel Metrics**: The research proposes two new metrics: the Component Synergy Score (CSS) for assessing inter-agent collaboration quality and Tool Utilization Efficacy (TUE) for evaluating the efficiency of tools in agent workflows.
+
+5. **Explainability and Security**: It discusses strategies to enhance the explainability of Agentic AI, and recommends methods to strengthen security and privacy through encryption, adversarial robustness, and adherence to regulatory standards.
+
+6. **Research Roadmap**: The review concludes with a roadmap aimed at the responsible development and deployment of Agentic AI, emphasizing alignment with TRiSM principles to ensure safe, transparent, and accountable operations.
+
+Overall, this review significantly contributes to understanding and managing the complexities and risks associated with the deployment of Agentic AI systems.
+
+Title: ChatCollab: Exploring Collaboration Between Humans and AI Agents in Software Teams
+Authors: Benjamin Klieger, Charis Charitsis, Miroslav Suzara, Sierra Wang, Nick Haber, John C. Mitchell
+Summary: We explore the potential for productive team-based collaboration between
+humans and Artificial Intelligence (AI) by presenting and conducting initial
+tests with a general framework that enables multiple human and AI agents to
+work together as peers. ChatCollab's novel architecture allows agents - human
+or AI - to join collaborations in any role, autonomously engage in tasks and
+communication within Slack, and remain agnostic to whether their collaborators
+are human or AI. Using software engineering as a case study, we find that our
+AI agents successfully identify their roles and responsibilities, coordinate
+with other agents, and await requested inputs or deliverables before
+proceeding. In relation to three prior multi-agent AI systems for software
+development, we find ChatCollab AI agents produce comparable or better software
+in an interactive game development task. We also propose an automated method
+for analyzing collaboration dynamics that effectively identifies behavioral
+characteristics of agents with distinct roles, allowing us to quantitatively
+compare collaboration dynamics in a range of experimental conditions. For
+example, in comparing ChatCollab AI agents, we find that an AI CEO agent
+generally provides suggestions 2-4 times more often than an AI product manager
+or AI developer, suggesting agents within ChatCollab can meaningfully adopt
+differentiated collaborative roles. Our code and data can be found at:
+https://github.com/ChatCollab.
+AI Insights: The research explores team-based collaboration between humans and AI through a framework called ChatCollab, designed for seamless interaction within Slack. This framework enables both human and AI agents to collaborate in various roles autonomously, regardless of whether their peers are human or AI. In a case study focused on software engineering, findings indicate that the AI agents effectively identify their roles, coordinate tasks, and manage communication. Compared to three other multi-agent AI systems, ChatCollab's AI agents achieved comparable or superior results in software production during an interactive game development task. 
+
+The study also introduces an automated method for analyzing collaboration dynamics, which discerns different behavioral characteristics among agents with distinct roles, revealing significant insights—such as an AI CEO providing suggestions more frequently than other roles. Key contributions of this research include:
+
+1. Development of an inclusive collaborative framework (ChatCollab) for human and AI agents.
+2. Demonstration of AI agents' capabilities in role identification and task coordination.
+3. Comparative performance metrics indicating the effectiveness of ChatCollab against existing systems.
+4. Introduction of an automated analysis method for understanding collaboration dynamics, highlighting the differentiation of agent roles.
+
+The project's code and data are publicly available for further research.
+
+Title: LLM Agent Honeypot: Monitoring AI Hacking Agents in the Wild
+Authors: Reworr, Dmitrii Volkov
+Summary: Attacks powered by Large Language Model (LLM) agents represent a growing
+threat to modern cybersecurity. To address this concern, we present LLM
+Honeypot, a system designed to monitor autonomous AI hacking agents. By
+augmenting a standard SSH honeypot with prompt injection and time-based
+analysis techniques, our framework aims to distinguish LLM agents among all
+attackers. Over a trial deployment of about three months in a public
+environment, we collected 8,130,731 hacking attempts and 8 potential AI agents.
+Our work demonstrates the emergence of AI-driven threats and their current
+level of usage, serving as an early warning of malicious LLM agents in the
+wild.
+AI Insights: The research introduces LLM Honeypot, a system specifically designed to monitor and analyze attacks conducted by Large Language Model (LLM) agents, which pose a growing cybersecurity threat. By enhancing a traditional SSH honeypot with prompt injection and time-based analytical techniques, the framework effectively identifies LLM agents among various attackers. During a three-month trial in a public environment, the system logged over 8 million hacking attempts, identifying 8 potential AI-driven attackers. The findings highlight the rising threats from AI and provide an initial overview of their prevalence and impact in the cybersecurity landscape.
+
+**Key Contributions:**
+1. Development of LLM Honeypot, a monitoring system for LLM-powered attacks.
+2. Integration of prompt injection and time-based analysis to differentiate AI agents from other attackers.
+3. Collection of extensive data (8,130,731 hacking attempts) highlighting the activity of potential AI attackers.
+4. Provision of early insights into the emergence and current usage of AI-driven threats in cybersecurity.
+

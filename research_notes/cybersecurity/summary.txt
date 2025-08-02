@@ -1,0 +1,117 @@
+Title: Cybersecurity Dynamics
+Authors: Shouhuai Xu
+Summary: We explore the emerging field of {\em Cybersecurity Dynamics}, a candidate
+foundation for the Science of Cybersecurity.
+AI Insights: The research abstract discusses the emerging discipline of Cybersecurity Dynamics, positioning it as a potential foundational element for the broader Science of Cybersecurity. Key contributions of the work include the exploration of dynamic interactions within cybersecurity environments, likely aiming to establish a systematic understanding of these interactions to inform better cybersecurity practices and policies.
+
+Title: Novel Approach for Cybersecurity Workforce Development: A Course in Secure Design
+Authors: Filipo Sharevski, Adam Trowbridge, Jessica Westbrook
+Summary: Training the future cybersecurity workforce to respond to emerging threats
+requires introduction of novel educational interventions into the cybersecurity
+curriculum. To be effective, these interventions have to incorporate trending
+knowledge from cybersecurity and other related domains while allowing for
+experiential learning through hands-on experimentation. To date, the
+traditional interdisciplinary approach for cybersecurity training has infused
+political science, law, economics or linguistics knowledge into the
+cybersecurity curriculum, allowing for limited experimentation. Cybersecurity
+students were left with little opportunity to acquire knowledge, skills, and
+abilities in domains outside of these. Also, students in outside majors had no
+options to get into cybersecurity. With this in mind, we developed an
+interdisciplinary course for experiential learning in the fields of
+cybersecurity and interaction design. The inaugural course teaches students
+from cybersecurity, user interaction design, and visual design the principles
+of designing for secure use - or secure design - and allows them to apply them
+for prototyping of Internet-of-Things (IoT) products for smart homes. This
+paper elaborates on the concepts of secure design and how our approach enhances
+the training of the future cybersecurity workforce.
+AI Insights: The research abstract discusses the need for innovative educational interventions in cybersecurity training to equip students to handle emerging threats effectively. Current curricula primarily integrate knowledge from disciplines such as political science and law, which limits hands-on experimentation. To address this gap, the authors developed an interdisciplinary course that combines cybersecurity with user interaction design and visual design. This course emphasizes "secure design" principles and enables students to prototype Internet-of-Things (IoT) products for smart homes. The paper highlights the significance of this approach in enriching the competencies of future cybersecurity professionals.
+
+**Key Contributions:**
+1. Development of an interdisciplinary course that merges cybersecurity with interaction and visual design.
+2. Emphasis on experiential learning through prototyping IoT products.
+3. Introduction of secure design principles into the curriculum.
+4. Expansion of opportunities for students in diverse majors to engage in cybersecurity education.
+
+Title: Building a Resilient Cybersecurity Posture: A Framework for Leveraging Prevent, Detect and Respond Functions and Law Enforcement Collaboration
+Authors: Francesco Schiliro
+Summary: This research paper proposes a framework for building a resilient
+cybersecurity posture that leverages prevent, detect, and respond functions and
+law enforcement collaboration. The Cybersecurity Resilience and Law Enforcement
+Collaboration (CyRLEC) Framework is designed to provide a comprehensive and
+integrated approach to cybersecurity that emphasizes collaboration with law
+enforcement agencies to mitigate cyber threats. The paper compares and
+contrasts the CyRLEC Framework with the NIST Cybersecurity Framework and
+highlights the critical differences between the two frameworks. While the NIST
+framework focuses on managing cybersecurity risk, the CyRLEC Framework takes a
+broader view of cybersecurity, including proactive prevention, early detection,
+rapid response to cyber-attacks, and close collaboration with law enforcement
+agencies to investigate and prosecute cybercriminals. The paper also provides a
+case study of a simulated real-world implementation of the CyRLEC Framework and
+evaluates its effectiveness in improving an organization's cybersecurity
+posture. The research findings demonstrate the value of the CyRLEC Framework in
+enhancing cybersecurity resilience and promoting effective collaboration with
+law enforcement agencies. Overall, this research paper contributes to the
+growing knowledge of cybersecurity frameworks and provides practical insights
+for organizations seeking to improve their cybersecurity posture.
+AI Insights: This research paper introduces the Cybersecurity Resilience and Law Enforcement Collaboration (CyRLEC) Framework, aimed at establishing a robust cybersecurity posture through a combination of prevention, detection, response, and collaboration with law enforcement agencies. The CyRLEC Framework offers a more integrated approach compared to the NIST Cybersecurity Framework, focusing not only on risk management but also on proactive measures, early detection, and quick responses to cyber threats, along with law enforcement partnership for investigating cybercrime.
+
+Key contributions of the research include:
+
+1. **Development of the CyRLEC Framework**: A comprehensive framework emphasizing collaboration with law enforcement to enhance cybersecurity resilience.
+2. **Comparison with NIST Framework**: Detailed analysis highlighting critical differences, particularly the broader scope of the CyRLEC Framework.
+3. **Practical Case Study**: Evaluation of a simulated implementation of the CyRLEC Framework, demonstrating its effectiveness in improving an organization’s cybersecurity posture.
+4. **Insights for Organizations**: Valuable practical guidance for organizations seeking to bolster their cybersecurity strategies through enhanced collaboration and resilience measures. 
+
+Overall, this paper enriches the field of cybersecurity frameworks and presents actionable insights for enhancing organizational security.
+
+Title: Cybersecurity Dynamics: A Foundation for the Science of Cybersecurity
+Authors: Shouhuai Xu
+Summary: Cybersecurity Dynamics is new concept that aims to achieve the modeling,
+analysis, quantification, and management of cybersecurity from a holistic
+perspective, rather than from a building-blocks perspective. It is centered at
+modeling and analyzing the attack-defense interactions in cyberspace, which
+cause a ``natural'' phenomenon -- the evolution of the global cybersecurity
+state. In this Chapter, we systematically introduce and review the
+Cybersecurity Dynamics foundation for the Science of Cybersecurity. We review
+the core concepts, technical approaches, research axes, and results that have
+been obtained in this endeavor. We outline a research roadmap towards the
+ultimate research goal, including a systematic set of technical barriers.
+AI Insights: The research abstract introduces the concept of **Cybersecurity Dynamics**, which aims to provide a comprehensive framework for modeling, analyzing, quantifying, and managing cybersecurity. Unlike traditional approaches that focus on individual components, this holistic perspective emphasizes understanding the interactions between attacks and defenses in cyberspace, leading to the natural evolution of the global cybersecurity state. 
+
+**Key Contributions:**
+1. **Foundation for the Science of Cybersecurity**: The concept establishes a systematic framework that integrates various aspects of cybersecurity into a cohesive understanding.
+2. **Core Concepts and Approaches**: It reviews essential ideas and technical methods used in the field, enhancing clarity and direction for future research.
+3. **Research Roadmap**: The chapter outlines a structured plan for future research, identifying technical challenges that need to be addressed to advance Cybersecurity Dynamics.
+4. **Analysis of Results**: It summarizes empirical findings from this research area, contributing to the existing body of knowledge in cybersecurity.
+
+Overall, the work seeks to advance the understanding of cybersecurity as an evolving system influenced by complex interactions.
+
+Title: Adopting the Cybersecurity Concepts into Curriculum The Potential Effects on Students Cybersecurity Knowledge
+Authors: Mohammad Azzeh, Ahmad Mousa Altamimi, Mahmood Albashayreh, Mohammad A AL-Oudat
+Summary: This study examines the effect of adopting cybersecurity concepts on the IT
+curriculum and determines the potential effect on students' knowledge of
+cybersecurity practices and level of awareness. To this end, a pilot study was
+first conducted to measure the current level of cybersecurity awareness. The
+results revealed that students do not have much knowledge of Cybersecurity.
+Thus, a four-step approach was proposed to infuse the relevant cybersecurity
+topics in five matched courses based on the latest Cybersecurity curricular
+guidelines (CSEC2017). A sample of 42 students was selected purposively without
+prior knowledge of Cybersecurity and divided identically into experimental and
+control groups. Students in the experimental group were asked to take five
+consecutive courses over five semesters. In each course, groups went through a
+pre-test for the infused topics. Then, the experimental group taught the
+corresponding infused topics. A post-test was administered to both groups at
+the end of each course, and the t-test was conducted. The results found
+significant differences between marks of prior and post-tests for 11 out of 14
+infused topics. These satisfactory results would encourage universities to
+infuse cybersecurity concepts into their curriculum
+AI Insights: This study investigates the impact of integrating cybersecurity concepts into the IT curriculum and its influence on students' cybersecurity awareness and knowledge. Initially, a pilot study assessed the current cybersecurity awareness among students, revealing a significant lack of knowledge in this area. In response, the researchers proposed a structured four-step approach to embed relevant cybersecurity topics across five selected courses, aligned with the latest CSEC2017 curricular guidelines.
+
+Forty-two students, selected without prior cybersecurity knowledge, were divided into experimental and control groups. The experimental group underwent a series of five courses over five semesters, where both pre-tests and post-tests were administered for the infused topics. Statistical analysis indicated significant improvements in test scores for 11 out of 14 topics, demonstrating the effectiveness of the curriculum changes.
+
+**Key Contributions:**
+1. Identification of a critical gap in students' cybersecurity knowledge.
+2. Development and implementation of a structured four-step approach for curriculum infusion.
+3. Provision of empirical evidence on the effectiveness of integrating cybersecurity concepts, showing significant improvements in students' understanding through pre- and post-tests.
+4. Encouragement for higher education institutions to incorporate cybersecurity into their IT curricula based on the positive results obtained.
+
